@@ -1,6 +1,7 @@
 # 출력 폴더
 output/
 shorts_final/
+blog_output/
 
 # Python
 __pycache__/
